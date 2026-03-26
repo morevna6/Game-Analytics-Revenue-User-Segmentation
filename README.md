@@ -51,5 +51,5 @@ The goal is to understand:
 
 ---
 
-## 🚀 Conclusion
+## Conclusion
 This analysis highlights key revenue drivers and user behavior patterns, helping to improve monetization and marketing strategies.
